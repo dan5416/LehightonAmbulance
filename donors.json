@@ -1,0 +1,489 @@
+{
+  "_help": "List every donor object in the donors array, in the order you want them to scroll. Keep the quotes, braces, and commas. Use null for website if none is available.",
+  "donors": [
+    {
+      "name": "903 Landscape Supply Inc",
+      "website": "https://903inc.com/"
+    },
+    {
+      "name": "A & R Trucking LLC",
+      "website": null
+    },
+    {
+      "name": "All Star Beer Inc",
+      "website": null
+    },
+    {
+      "name": "Architectural Design Construction",
+      "website": null
+    },
+    {
+      "name": "Barry L Bills",
+      "website": null
+    },
+    {
+      "name": "Bear Mountain Real Estate LLC",
+      "website": "https://bearmtnrealestate.com/"
+    },
+    {
+      "name": "Beautiful Hidden Treasures",
+      "website": null
+    },
+    {
+      "name": "Beverly Kunkel",
+      "website": null
+    },
+    {
+      "name": "Binder Insurance",
+      "website": null
+    },
+    {
+      "name": "Blocker Enterprises",
+      "website": "https://blockerscollision.com/"
+    },
+    {
+      "name": "Borough of Jim Thorpe",
+      "website": "https://jtborough.org/"
+    },
+    {
+      "name": "Brisbane Industrial Drive Co",
+      "website": null
+    },
+    {
+      "name": "Bruce D Hoffman",
+      "website": null
+    },
+    {
+      "name": "Carbon County Envmtl Eductl",
+      "website": "https://www.carboneec.org/"
+    },
+    {
+      "name": "Carbon Oral Surgery Associates",
+      "website": "https://carbonoralsurgery.com/"
+    },
+    {
+      "name": "Carecar LLC",
+      "website": "https://www.carecar.co/"
+    },
+    {
+      "name": "Carol Kearney",
+      "website": null
+    },
+    {
+      "name": "Cataldo Builders",
+      "website": "https://www.michaelcataldobuilders.com/"
+    },
+    {
+      "name": "Charles Wildoner",
+      "website": null
+    },
+    {
+      "name": "Chris Nothstein",
+      "website": null
+    },
+    {
+      "name": "Christine Anewalt",
+      "website": null
+    },
+    {
+      "name": "Christman Farm",
+      "website": null
+    },
+    {
+      "name": "Clark Shoenberger",
+      "website": null
+    },
+    {
+      "name": "Cls Jones Inc",
+      "website": null
+    },
+    {
+      "name": "Collevechio/Ketchledge",
+      "website": null
+    },
+    {
+      "name": "Curious Kids Play Learn Pl LLC",
+      "website": null
+    },
+    {
+      "name": "Dance with Kim",
+      "website": null
+    },
+    {
+      "name": "Dennis & Deborah Ruch",
+      "website": null
+    },
+    {
+      "name": "Dennis & Theresa Balliet",
+      "website": null
+    },
+    {
+      "name": "Desousa Oil and Service Corp",
+      "website": "https://desousaoil.com/"
+    },
+    {
+      "name": "Discount Septic",
+      "website": null
+    },
+    {
+      "name": "Dolinsky Brothers Inc",
+      "website": null
+    },
+    {
+      "name": "Donald B Remmey Inc",
+      "website": null
+    },
+    {
+      "name": "Dr Samuel Dolgopol",
+      "website": null
+    },
+    {
+      "name": "Ferko Auto Body",
+      "website": null
+    },
+    {
+      "name": "First National Pharmacy",
+      "website": "https://www.mygnp.com/pharmacies/first-national-pharmacy-lehighton-pa-18235/"
+    },
+    {
+      "name": "Frederick W Bresswein",
+      "website": null
+    },
+    {
+      "name": "Frederick Maloney",
+      "website": null
+    },
+    {
+      "name": "Gary Wentz",
+      "website": null
+    },
+    {
+      "name": "Gdk Development Inc",
+      "website": null
+    },
+    {
+      "name": "George L Maness",
+      "website": null
+    },
+    {
+      "name": "Harry & Connie Barnes",
+      "website": null
+    },
+    {
+      "name": "Hydros Cafe",
+      "website": null
+    },
+    {
+      "name": "lavona Schleicher",
+      "website": null
+    },
+    {
+      "name": "Immaculate Conception Church",
+      "website": "https://www.catholicchurchesofjimthorpe.org/"
+    },
+    {
+      "name": "Inn at Jim Thorpe",
+      "website": "https://innjt.com/"
+    },
+    {
+      "name": "J C Small Engine Service",
+      "website": null
+    },
+    {
+      "name": "Jacobs United Church of Christ",
+      "website": null
+    },
+    {
+      "name": "James J Shober III Ritor Insrer",
+      "website": null
+    },
+    {
+      "name": "Jane F Engler Esq",
+      "website": null
+    },
+    {
+      "name": "Jeff Kleintop",
+      "website": null
+    },
+    {
+      "name": "Jim Thorpe Market",
+      "website": "https://www.jimthorpemarket.com/"
+    },
+    {
+      "name": "Jim Thorpe Neighborhood Bank",
+      "website": "https://jtnb.com/"
+    },
+    {
+      "name": "John J. DeMatte III",
+      "website": null
+    },
+    {
+      "name": "Johns Auto Repair",
+      "website": null
+    },
+    {
+      "name": "Joseph Bubble",
+      "website": null
+    },
+    {
+      "name": "Jrfayash Inc",
+      "website": null
+    },
+    {
+      "name": "K Chevrolet-Cadillac Inc",
+      "website": null
+    },
+    {
+      "name": "Kathys Hair Care",
+      "website": null
+    },
+    {
+      "name": "Kochs TV and Appliances Inc",
+      "website": null
+    },
+    {
+      "name": "L D Andrews",
+      "website": null
+    },
+    {
+      "name": "Lansford American Legion",
+      "website": null
+    },
+    {
+      "name": "Lehigh Gorge Scenic Railroad",
+      "website": null
+    },
+    {
+      "name": "Lehighton Outdoor Center LLC",
+      "website": null
+    },
+    {
+      "name": "Leonard Green",
+      "website": null
+    },
+    {
+      "name": "Liberty Auto Glass",
+      "website": null
+    },
+    {
+      "name": "Lock & Load Container",
+      "website": null
+    },
+    {
+      "name": "Louis & Rita Spinelli",
+      "website": null
+    },
+    {
+      "name": "Marianne Yasso Clu Lutcf",
+      "website": null
+    },
+    {
+      "name": "Mary Kay Cosmetics/Pam Reilly",
+      "website": null
+    },
+    {
+      "name": "Massage Thrapy by Roxanne Neri",
+      "website": null
+    },
+    {
+      "name": "Miller Funeral Home Inc",
+      "website": null
+    },
+    {
+      "name": "Naturally Yours",
+      "website": null
+    },
+    {
+      "name": "Natures Trail",
+      "website": null
+    },
+    {
+      "name": "Neebs",
+      "website": null
+    },
+    {
+      "name": "Northeast Chemical Supply Co",
+      "website": null
+    },
+    {
+      "name": "NPA LLC TA Mahoning Inn",
+      "website": null
+    },
+    {
+      "name": "Old Jail Museum Inc",
+      "website": null
+    },
+    {
+      "name": "Olde Tyme Corner Store",
+      "website": null
+    },
+    {
+      "name": "Patricia & Peter Delazio",
+      "website": null
+    },
+    {
+      "name": "Patrick J Hanley Do",
+      "website": null
+    },
+    {
+      "name": "Pencor Services Inc",
+      "website": null
+    },
+    {
+      "name": "Person Agency Inc",
+      "website": null
+    },
+    {
+      "name": "Philip E. Cinamella",
+      "website": null
+    },
+    {
+      "name": "Photography by M Schwartz",
+      "website": null
+    },
+    {
+      "name": "Printing 4u",
+      "website": null
+    },
+    {
+      "name": "R A Ahner Furniture",
+      "website": null
+    },
+    {
+      "name": "Rhonda & Paul Skodacek",
+      "website": null
+    },
+    {
+      "name": "Richard & Kathy Reaman",
+      "website": null
+    },
+    {
+      "name": "Richard M Newton Family DDS",
+      "website": null
+    },
+    {
+      "name": "Rick Blocker",
+      "website": null
+    },
+    {
+      "name": "Ronald Bowman",
+      "website": null
+    },
+    {
+      "name": "Ronald & Janice Hemerly",
+      "website": null
+    },
+    {
+      "name": "Ronald Douglas",
+      "website": null
+    },
+    {
+      "name": "Saint Matthews Lutheran Church",
+      "website": null
+    },
+    {
+      "name": "Sandra Ahner",
+      "website": null
+    },
+    {
+      "name": "Serfass Concrete Chris Contr",
+      "website": null
+    },
+    {
+      "name": "Semilab USA LLC",
+      "website": null
+    },
+    {
+      "name": "Sisters Hair Design",
+      "website": null
+    },
+    {
+      "name": "Smith Country Store",
+      "website": null
+    },
+    {
+      "name": "Soniann & Richard Ratcliffe",
+      "website": null
+    },
+    {
+      "name": "St Johns Lutheran Church",
+      "website": null
+    },
+    {
+      "name": "St Pauls Lutheran Church",
+      "website": null
+    },
+    {
+      "name": "Stoney Ridge Fabricators",
+      "website": null
+    },
+    {
+      "name": "Summit Hill Heritage Center",
+      "website": null
+    },
+    {
+      "name": "Summit Hill United Methdst Ch",
+      "website": null
+    },
+    {
+      "name": "Timothy J Solt",
+      "website": null
+    },
+    {
+      "name": "Treasure Shop",
+      "website": null
+    },
+    {
+      "name": "Trinity Lutheran Church",
+      "website": null
+    },
+    {
+      "name": "Tuffcamp LLC",
+      "website": null
+    },
+    {
+      "name": "Vic & Linda Tiounoff",
+      "website": null
+    },
+    {
+      "name": "Wallace Putkowski",
+      "website": null
+    },
+    {
+      "name": "Walter J Fagan M D",
+      "website": null
+    },
+    {
+      "name": "Weavers Auto Service LLC",
+      "website": null
+    },
+    {
+      "name": "Well-Being Enterprises LLC",
+      "website": null
+    },
+    {
+      "name": "William & Marie Klotz",
+      "website": null
+    },
+    {
+      "name": "William W Beisel",
+      "website": null
+    },
+    {
+      "name": "William Bryfogle",
+      "website": null
+    },
+    {
+      "name": "Zarembas Cleaning Service",
+      "website": null
+    },
+    {
+      "name": "Zimmermans Dairy Inc",
+      "website": null
+    },
+    {
+      "name": "Zion United Church of Christ",
+      "website": null
+    }
+  ]
+}

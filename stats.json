@@ -1,0 +1,9 @@
+{
+  "_help": "Edit the value and label of each stat. Keep the same structure. Values are text, so you can write things like 4,200+ or 75 years.",
+  "stats": [
+    { "id": "calls", "value": "5000", "label": "Emergency responses" },
+    { "id": "years", "value": "72", "label": "Years serving the area" },
+    { "id": "members", "value": "4280", "label": "Subscribing households" },
+    { "id": "crew", "value": "120", "label": "EMTs and paramedics on the team" }
+  ]
+}
